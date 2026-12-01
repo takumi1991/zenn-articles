@@ -8,7 +8,7 @@ published: true
 
 # Azure Always Free Services
 
-Updated: 2026-11-01T05:49:57.017Z(UTC)
+Updated: 2026-12-01T15:52:34.996Z(UTC)
 
 Azure provides many services that can be used for free within certain limits. This article organizes those services by category.
 
