@@ -88,10 +88,10 @@ Free Tier(monthly limits): 1 TB queries per month
 ### Datastream
 
 データベースやアプリケーションの間で、最小限のレイテンシでデータを確実に複製。
-毎月無料で使える上限: 
+毎月無料で使える上限: 対象となるファースト パーティ ソースから 最大 100 GiB の CDC データ（1 か月あたり）
 
 Reliably replicates data across your databases and applications with minimal latency.
-Free Tier(monthly limits): 
+Free Tier(monthly limits): Up to 100 GiB of CDC data from eligible first-party sources per month.
 
 🔗 https://docs.cloud.google.com/free/docs/free-cloud-features#datastream
 
@@ -281,16 +281,6 @@ Free Tier(monthly limits): 6 secret versions per month
 
 
 ## 📂 その他
-
-### Agent Engine
-
-AI エージェント向けのエンタープライズ グレードのオーケストレーションとカスタマイズ。
-毎月無料で使える上限: 最初の 180,000 vCPU 秒（50 時間）（1 か月あたり）
-
-AI エージェント向けのエンタープライズ グレードのオーケストレーションとカスタマイズ。
-Free Tier(monthly limits): 最初の 180,000 vCPU 秒（50 時間）（1 か月あたり）
-
-🔗 https://docs.cloud.google.com/free/docs/free-cloud-features#agent-engine
 
 ### オペレーション
 
