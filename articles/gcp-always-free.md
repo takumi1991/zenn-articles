@@ -203,10 +203,10 @@ Free Tier(monthly limits): 0.5 GB of storage per month
 ### Cloud Build
 
 高速で一貫した信頼性の高いビルドを Google Cloud で実行。
-毎月無料で使える上限: 120 ビルド分数（1 日あたり）
+毎月無料で使える上限: 1 か月あたり 2,500 ビルド分（e2-standard-2）
 
 Fast, consistent, reliable builds on Google Cloud.
-Free Tier(monthly limits): 120 build-minutes per day
+Free Tier(monthly limits): 2500 e2-standard-2 build-minutes per month
 
 🔗 https://cloud.google.com/free/docs/gcp-free-tier/#cloud-build
 
